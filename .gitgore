@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+
+*.gif
+*.png
+*.jpg
+
+*.mat
+*.txt
+
+.env
+.vscode/
+
+.ipynb_checkpoints/

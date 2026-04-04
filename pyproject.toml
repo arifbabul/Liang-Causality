@@ -1,0 +1,11 @@
+[project]
+name = "liang-causality"
+version = "0.1.0"
+description = "Liang-Kleeman Information Flow Pipeline"
+authors = [{name="Ethan Kain"}]
+dependencies = [
+    "numpy",
+    "matplotlib",
+    "scipy",
+    "statsmodels"
+]
